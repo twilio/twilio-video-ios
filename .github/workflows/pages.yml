@@ -27,8 +27,8 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    # Twilio's runner pool; GitHub-hosted runners aren't available to this org.
-    runs-on: twilio-internal-ubuntu-latest-slim
+    # Enterprise runner group github-hosted-large; the repo must be added to it.
+    runs-on: ubuntu-x64
     steps:
       # Org policy requires actions pinned to a full commit SHA.
       - name: Checkout
