@@ -21,7 +21,7 @@ source 'https://github.com/CocoaPods/Specs'
 platform :ios, '12.2'
 
 target 'TARGET_NAME' do
-    pod 'TwilioVideo', '~> 5.11.0'
+    pod 'TwilioVideo', '~> 5.11'
 end
 ```
 
@@ -30,7 +30,7 @@ Then run `pod install` to install the dependencies for your project.
 To integrate the static framework, use the `TwilioVideo-static` pod:
 
 ```
-  pod 'TwilioVideo-static', '~> 5.11.0'
+  pod 'TwilioVideo-static', '~> 5.11'
 ```
 
 ### Manual Integration
